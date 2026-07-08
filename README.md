@@ -92,41 +92,7 @@ The YOLO26x model was fine-tuned on a custom maritime thermal dataset using the 
 * Ultralytics
 * OpenCV
 
-Install the required packages:
-
-```bash
-git clone https://github.com/yourusername/MaritimeThermalYolo.git
-
-cd MaritimeThermalYolo
-
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# Linux
-source venv/bin/activate
-
-pip install -r requirements.txt
-```
-
----
-
-## Training
-
-```bash
-python train.py
-```
-
----
-
-## Detection and Tracking
-
-```bash
-python inference.py
-```
-
----
+I
 
 ## Results
 
@@ -158,3 +124,12 @@ The trained model detects and tracks multiple maritime objects in thermal videos
 ## Acknowledgements
 
 This project was developed for research and educational purposes to explore deep learning-based maritime thermal object detection and multi-object tracking.
+
+## Model Weights
+
+The trained model weights are not included in this repository due to GitHub's file size limitations.
+
+Download the weights from the link below:
+
+### Fine-tuned YOLO26x
+https://drive.google.com/drive/folders/1U_M27gKApgdStrqG5kiE9leZiS5Pyhiz?usp=sharing
