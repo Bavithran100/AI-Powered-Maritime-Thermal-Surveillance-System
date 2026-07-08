@@ -1,0 +1,7 @@
+path: dataset_preprocessed
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 16
+names: ['boat', 'bulk carrier', 'canoe', 'container ship', 'fishing_boat', 'fishing_trawler', 'liner', 'motorboat', 'sailboat', 'ship', 'tall_buoy', 'tugboat', 'unknown_boat', 'warship', 'yacht', 'person']

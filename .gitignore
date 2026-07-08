@@ -1,0 +1,3 @@
+*.pt
+weights/
+thermal_ship_detection-2/weights/
